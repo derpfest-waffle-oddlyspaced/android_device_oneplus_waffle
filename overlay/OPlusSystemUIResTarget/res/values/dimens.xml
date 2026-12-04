@@ -14,4 +14,8 @@
     <!-- Microns/ums (1000 um = 1mm) per pixel for the given device. If unspecified, UI that
          relies on this value will not be sized correctly. -->
     <item name="pixel_pitch" format="float" type="dimen">49.80</item>
+
+    <!-- Line the vertical volume dialog slider up with the volume rocker, whose center sits
+         about a third of the way down the right edge (same as on sm8350, which uses 0.1). -->
+    <item name="volume_dialog_slider_vertical_bias" format="float" type="dimen">0.1</item>
 </resources>
